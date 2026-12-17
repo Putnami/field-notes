@@ -1,0 +1,10 @@
+# bun 1.4.5, react-dom/server build: resolved by the runtime
+stage            rows  cpu/op(us)  wall/op(us)  chunks/op  us/extra-row(cpu)
+data              100          30           29          0
+data             1000         136          136          0  0.12
+turbo-encode      100         208          213          1
+turbo-encode     1000        3292         3321          1  3.43
+render->pipe      100         516          518       1540
+render->pipe     1000        5215         5267      15040  5.22
+render->bridge    100        2840         2865       1540
+render->bridge   1000       34386        34642      15040  35.05

@@ -1,0 +1,169 @@
+# app-prof-100.cpuprofile: 24.30 s sampled, 18.67 s busy (non-idle), 3000 requests, 6223 us busy/req. Percentages of busy time.
+
+## Self time by bucket
+ 22.6%    1406 us/req  (garbage collector)
+ 12.7%     793 us/req  react Flight server (RSC payload serialization)
+ 11.4%     708 us/req  react Flight client (payload decoding, SSR layer)
+ 11.3%     701 us/req  node streams, http, events
+ 10.3%     641 us/req  next (other)
+  9.2%     572 us/req  react-dom/server (Fizz, HTML render)
+  4.5%     282 us/req  next app-render & stream-utils
+  3.5%     221 us/req  node text encoding & buffers
+  2.2%     140 us/req  next: inline RSC payload into HTML
+  2.1%     128 us/req  (program)
+  1.0%      62 us/req  page code
+  0.8%      50 us/req  other: server/base-server.ts
+  0.6%      37 us/req  react core (elements, jsx)
+  0.6%      36 us/req  native/builtin: (anonymous)
+  0.6%      36 us/req  native/builtin: runMicrotasks
+  0.6%      34 us/req  other: trace/tracer.ts
+  0.4%      27 us/req  native/builtin: structuredClone
+  0.4%      26 us/req  other: runtime/runtime-utils.ts
+  0.4%      26 us/req  native/builtin: writev
+  0.4%      24 us/req  native/builtin: parse
+  0.3%      21 us/req  other: router-utils/resolve-routes.ts
+  0.3%      17 us/req  other: server/load-manifest.external.ts
+  0.3%      16 us/req  other: node:path
+  0.2%      14 us/req  other: lib/router-server.ts
+  0.2%      13 us/req  native/builtin: indexOfBuffer
+  0.2%      10 us/req  other: ssr/[root-of-the-server]__1wcm0-n0zajh8._.js
+  0.1%       9 us/req  other: server/request-meta.ts
+  0.1%       9 us/req  other: utils/app-paths.ts
+  0.1%       9 us/req  other: node-environment-extensions/fast-set-immediate.external.ts
+  0.1%       8 us/req  native/builtin: decodeUTF8
+  0.1%       7 us/req  other: lib/route-pattern-normalizer.ts
+  0.1%       7 us/req  other: utils/interception-routes.ts
+  0.1%       7 us/req  other: lib/lru-cache.ts
+  0.1%       7 us/req  other: after/awaiter.ts
+  0.1%       7 us/req  other: router-utils/instrumentation-globals.external.ts
+  0.1%       6 us/req  other: lib/patch-set-header.ts
+  0.1%       6 us/req  native/builtin: set Navigator
+  0.1%       6 us/req  other: incremental-cache/index.ts
+  0.1%       5 us/req  other: api-utils/get-cookie-parser.ts
+  0.1%       5 us/req  other: server/load-components.ts
+
+## Inclusive time by bucket (a bucket counts once per sample)
+130.2%    8101 us/req  (root)
+ 45.4%    2827 us/req  node streams, http, events
+ 22.6%    1406 us/req  (garbage collector)
+ 21.5%    1338 us/req  next app-render & stream-utils
+ 20.5%    1276 us/req  react-dom/server (Fizz, HTML render)
+ 19.5%    1215 us/req  next (other)
+ 14.6%     911 us/req  react Flight server (RSC payload serialization)
+ 12.8%     797 us/req  native/builtin: runMicrotasks
+ 11.8%     735 us/req  react Flight client (payload decoding, SSR layer)
+  4.5%     282 us/req  node text encoding & buffers
+  4.4%     273 us/req  other: trace/tracer.ts
+  4.0%     246 us/req  next: inline RSC payload into HTML
+  3.2%     197 us/req  other: server/base-server.ts
+  2.1%     128 us/req  (program)
+  1.6%      98 us/req  react core (elements, jsx)
+  1.2%      77 us/req  page code
+  0.8%      52 us/req  other: lib/router-server.ts
+  0.8%      51 us/req  other: router-utils/resolve-routes.ts
+  0.6%      39 us/req  other: lib/start-server.ts
+  0.6%      36 us/req  native/builtin: (anonymous)
+  0.6%      35 us/req  other: runtime/runtime-utils.ts
+  0.4%      27 us/req  native/builtin: structuredClone
+  0.4%      26 us/req  native/builtin: writev
+  0.4%      24 us/req  native/builtin: parse
+  0.4%      23 us/req  other: node-environment-extensions/fast-set-immediate.external.ts
+  0.4%      23 us/req  other: server/load-manifest.external.ts
+  0.4%      23 us/req  other: utils/parse-url.ts
+  0.4%      22 us/req  other: server/require-hook.ts
+  0.3%      18 us/req  other: base-http/node.ts
+  0.3%      16 us/req  other: node:path
+  0.2%      15 us/req  other: lib/patch-set-header.ts
+  0.2%      14 us/req  other: server/load-components.ts
+  0.2%      13 us/req  native/builtin: indexOfBuffer
+  0.2%      13 us/req  other: utils/parse-relative-url.ts
+  0.2%      13 us/req  other: ssr/[root-of-the-server]__1wcm0-n0zajh8._.js
+  0.2%      12 us/req  other: server/next.ts
+  0.2%      11 us/req  other: utils/app-paths.ts
+  0.2%      10 us/req  other: utils/route-match-utils.ts
+  0.1%       9 us/req  other: server/request-meta.ts
+  0.1%       8 us/req  native/builtin: decodeUTF8
+
+## Self time, top 40 functions
+ 22.6%    1406 us/req  (garbage collector) [(native)]
+  5.6%     351 us/req  parseModel@2192 [react-server-dom-turbopack-client.node.production.js]
+  3.5%     219 us/req  renderModelDestructive@1716 [react-server-dom-turbopack-server.node.production.js]
+  3.4%     211 us/req  resolveModel@1428 [react-server-dom-turbopack-server.node.production.js]
+  3.0%     186 us/req  reviveModel@2196 [react-server-dom-turbopack-client.node.production.js]
+  2.1%     128 us/req  (program) [(native)]
+  1.9%     117 us/req  renderElement@4899 [react-dom-server.node.production.js]
+  1.7%     103 us/req  readInlineFlightData@989 [stream-ops.node.ts]
+  1.6%     102 us/req  emitChunk@2166 [react-server-dom-turbopack-server.node.production.js]
+  1.4%      89 us/req  writeUtf8String [(native)]
+  1.4%      88 us/req  structuredClone [js_transferable]
+  1.0%      60 us/req  writeToDedupeMap@1542 [react-server-dom-turbopack-server.node.production.js]
+  1.0%      59 us/req  writeChunk@58 [react-dom-server.node.production.js]
+  0.9%      54 us/req  flushCompletedChunks@2315 [react-server-dom-turbopack-server.node.production.js]
+  0.8%      53 us/req  pushStartInstance@1321 [react-dom-server.node.production.js]
+  0.8%      48 us/req  (anonymous)@7709 [react-dom-server.node.production.js]
+  0.6%      39 us/req  createComponentTreeInternal@125 [create-component-tree.tsx]
+  0.6%      39 us/req  processBinaryChunk@2098 [react-server-dom-turbopack-client.node.production.js]
+  0.6%      36 us/req  (anonymous) [(native)]
+  0.6%      36 us/req  runMicrotasks [(native)]
+  0.6%      35 us/req  retryNode@5648 [react-dom-server.node.production.js]
+  0.5%      31 us/req  createUnsafeBuffer [buffer]
+  0.5%      29 us/req  bind [node:async_hooks]
+  0.4%      27 us/req  renderElement@1305 [react-server-dom-turbopack-server.node.production.js]
+  0.4%      27 us/req  structuredClone [(native)]
+  0.4%      26 us/req  items@18 [page.tsx]
+  0.4%      26 us/req  flushCompletedQueues@7240 [react-dom-server.node.production.js]
+  0.4%      26 us/req  (anonymous)@587 [runtime-utils.ts]
+  0.4%      26 us/req  writev [(native)]
+  0.4%      26 us/req  resolveViewportItemsImpl@147 [resolve-metadata.js]
+  0.4%      25 us/req  encodeInto [encoding]
+  0.4%      24 us/req  parseModelString@1507 [react-server-dom-turbopack-client.node.production.js]
+  0.4%      24 us/req  parse [(native)]
+  0.4%      23 us/req  processTicksAndRejections [task_queues]
+  0.4%      23 us/req  TablePage@15 [page.tsx]
+  0.3%      21 us/req  (anonymous) [observe]
+  0.3%      19 us/req  prepareImpl@829 [route-module.ts]
+  0.3%      18 us/req  encodeInto [(native)]
+  0.3%      18 us/req  resolveMetadataItemsImpl@87 [resolve-metadata.js]
+  0.3%      17 us/req  fromList [readable]
+
+## Inclusive time, top 40 functions
+130.2%    8101 us/req  (root) [(native)]
+ 22.6%    1406 us/req  (garbage collector) [(native)]
+ 20.1%    1251 us/req  runInAsyncScope [node:async_hooks]
+ 19.9%    1238 us/req  runMicrotask [task_queues]
+ 19.9%    1236 us/req  (anonymous) [task_queues]
+ 19.1%    1188 us/req  processTicksAndRejections [task_queues]
+ 15.7%     979 us/req  retryNode@5648 [react-dom-server.node.production.js]
+ 15.7%     977 us/req  renderElement@4899 [react-dom-server.node.production.js]
+ 14.7%     917 us/req  processImmediate [timers]
+ 14.2%     885 us/req  runNextTicks [task_queues]
+ 14.2%     881 us/req  renderNodeDestructive@5638 [react-dom-server.node.production.js]
+ 14.0%     873 us/req  finishFunctionComponent@4866 [react-dom-server.node.production.js]
+ 14.0%     873 us/req  performWork@2284 [react-server-dom-turbopack-server.node.production.js]
+ 14.0%     872 us/req  runWithRequest@937 [react-server-dom-turbopack-server.node.production.js]
+ 14.0%     871 us/req  performWorkWithRequest@2287 [react-server-dom-turbopack-server.node.production.js]
+ 13.3%     828 us/req  renderChildrenArray@5945 [react-dom-server.node.production.js]
+ 13.3%     827 us/req  renderNode@6189 [react-dom-server.node.production.js]
+ 12.8%     797 us/req  runMicrotasks [(native)]
+ 12.1%     751 us/req  retryTaskWithRequest@2216 [react-server-dom-turbopack-server.node.production.js]
+ 11.8%     733 us/req  emitChunk@2166 [react-server-dom-turbopack-server.node.production.js]
+ 11.4%     707 us/req  emit [node:events]
+ 10.4%     645 us/req  resolveModel@1428 [react-server-dom-turbopack-server.node.production.js]
+  9.3%     581 us/req  (anonymous)@1372 [react-server-dom-turbopack-server.node.production.js]
+  9.2%     574 us/req  parseModel@2192 [react-server-dom-turbopack-client.node.production.js]
+  8.9%     553 us/req  initializeModelChunk@976 [react-server-dom-turbopack-client.node.production.js]
+  7.5%     466 us/req  renderModelDestructive@1716 [react-server-dom-turbopack-server.node.production.js]
+  7.4%     459 us/req  run [async_context_frame]
+  7.1%     444 us/req  readChunk@786 [react-server-dom-turbopack-client.node.production.js]
+  6.1%     382 us/req  (anonymous)@3711 [app-render.tsx]
+  5.6%     351 us/req  performWork@6670 [react-dom-server.node.production.js]
+  5.0%     309 us/req  Readable.read [readable]
+  4.9%     303 us/req  (anonymous)@4447 [react-dom-server.node.production.js]
+  4.7%     295 us/req  (anonymous)@2404 [react-server-dom-turbopack-server.node.production.js]
+  4.6%     286 us/req  resume_ [readable]
+  4.6%     284 us/req  flow [readable]
+  4.2%     260 us/req  (anonymous)@2299 [react-server-dom-turbopack-client.node.production.js]
+  4.0%     247 us/req  trace@392 [tracer.ts]
+  3.9%     245 us/req  createNodeInlinedDataStream@963 [stream-ops.node.ts]
+  3.9%     241 us/req  renderToNodeFizzStream@605 [stream-ops.node.ts]
+  3.9%     240 us/req  reviveModel@2196 [react-server-dom-turbopack-client.node.production.js]

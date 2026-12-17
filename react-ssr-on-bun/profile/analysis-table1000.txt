@@ -1,0 +1,201 @@
+# cpuprofiles/node/CPU.20261217.204743.1.0.001.cpuprofile
+total 54.51s, busy (non-idle) 26.27s
+
+## Self time by package (% of busy)
+  22.8%  self    24.5% incl  react-router/turbo-stream
+  19.9%  self    39.5% incl  react-dom/server
+  13.0%  self    13.0% incl  GC
+  11.2%  self    35.8% incl  react-router
+   7.9%  self     9.5% incl  native: other
+   5.5%  self    49.4% incl  runtime: other js (node:internal)
+   4.6%  self    15.7% incl  app build (routes, entry.server)
+   3.2%  self     3.2% incl  native: streams/io
+   2.4%  self    28.2% incl  runtime: node streams
+   1.8%  self     1.8% incl  (program)
+   1.8%  self     3.5% incl  @react-router/node
+   1.4%  self    10.1% incl  runtime: node http
+   1.2%  self     3.0% incl  react
+   0.7%  self     8.1% incl  runtime: other js (node:events)
+   0.5%  self     2.8% incl  @react-router/express
+   0.3%  self     4.7% incl  express
+   0.3%  self     5.2% incl  router
+   0.3%  self     5.0% incl  send
+   0.2%  self     0.4% incl  runtime: other js (node:timers)
+   0.2%  self     0.2% incl  runtime: other js (node:path)
+   0.1%  self     2.1% incl  runtime: other js (node:buffer)
+   0.1%  self     0.1% incl  path-to-regexp
+   0.1%  self     0.1% incl  mime-types
+   0.1%  self     4.7% incl  runtime: other js (node:fs)
+   0.1%  self     3.5% incl  runtime: other js (node:net)
+   0.1%  self     4.9% incl  serve-static
+   0.1%  self     8.1% incl  runtime: other js (node:async_hooks)
+   0.0%  self     0.1% incl  debug
+   0.0%  self     0.0% incl  http-errors
+   0.0%  self     0.0% incl  parseurl
+   0.0%  self     0.0% incl  runtime: other js (node:zlib)
+   0.0%  self     0.4% incl  runtime: other js (node:diagnostics_channel)
+   0.0%  self     0.0% incl  get-intrinsic
+   0.0%  self     0.0% incl  object-inspect
+   0.0%  self     0.0% incl  ipaddr.js
+   0.0%  self     0.0% incl  content-type
+   0.0%  self     0.0% incl  runtime: other js (node:os)
+   0.0%  self     0.0% incl  runtime: other js (node:tty)
+   0.0%  self     0.1% incl  qs
+   0.0%  self     0.0% incl  is-promise
+   0.0%  self     0.2% incl  body-parser
+   0.0%  self     0.0% incl  proxy-addr
+
+## Top 30 functions by self time (% of busy)
+  13.0%  (garbage collector) :0
+   5.8%  stringify node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:31
+   4.5%  StreamTransfer node_modules/react-router/dist/production/lib/dom/ssr/single-fetch.js:27
+   4.5%  writeChunk node_modules/react-dom/cjs/react-dom-server.node.production.js:58
+   4.0%  flattenValue node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:35
+   3.8%  start node_modules/react-router/dist/production/vendor/turbo-stream-v2/turbo-stream.js:111
+   3.1%  writev :0
+   3.0%  stat :0
+   2.8%  (anon) node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:57
+   2.6%  loader$2 build/server/index.js:150
+   2.5%  getNow node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:13
+   2.3%  flatten node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:15
+   2.3%  pushStartGenericElement node_modules/react-dom/cjs/react-dom-server.node.production.js:1271
+   1.9%  (anon) :0
+   1.8%  (program) :0
+   1.8%  retryNode node_modules/react-dom/cjs/react-dom-server.node.production.js:5632
+   1.5%  pushStartInstance node_modules/react-dom/cjs/react-dom-server.node.production.js:1310
+   1.5%  renderElement node_modules/react-dom/cjs/react-dom-server.node.production.js:4888
+   1.3%  partsForObj node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:57
+   1.2%  encodeInto :0
+   1.1%  flushSubtree node_modules/react-dom/cjs/react-dom-server.node.production.js:6946
+   1.1%  encodeInto node:internal/encoding:360
+   1.0%  renderNode node_modules/react-dom/cjs/react-dom-server.node.production.js:6151
+   1.0%  Table build/server/index.js:164
+   1.0%  performWork node_modules/react-dom/cjs/react-dom-server.node.production.js:6608
+   0.8%  enqueue node_modules/@react-router/node/dist/index.js:303
+   0.8%  jsxProd node_modules/react/cjs/react-jsx-runtime.production.js:14
+   0.8%  encode node:internal/encoding:355
+   0.6%  (anon) build/server/index.js:170
+   0.6%  encodeUtf8String :0
+
+## Inclusive time of selected functions (% of busy)
+  38.5%  performWork node_modules/react-dom/cjs/react-dom-server.node.production.js:6608
+  24.3%  start node_modules/react-router/dist/production/vendor/turbo-stream-v2/turbo-stream.js:111
+  23.8%  retryNode node_modules/react-dom/cjs/react-dom-server.node.production.js:5632
+  19.2%  encode node_modules/react-router/dist/production/vendor/turbo-stream-v2/turbo-stream.js:96
+  19.0%  flatten node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:15
+  17.8%  renderNodeDestructive node_modules/react-dom/cjs/react-dom-server.node.production.js:5622
+  16.6%  stringify node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:31
+  11.0%  flushCompletedQueues node_modules/react-dom/cjs/react-dom-server.node.production.js:7178
+   9.8%  renderToPipeableStream build/server/index.js:39
+   9.8%  flushSegment node_modules/react-dom/cjs/react-dom-server.node.production.js:6988
+   9.8%  flushSubtree node_modules/react-dom/cjs/react-dom-server.node.production.js:6946
+   9.0%  writeChunk node_modules/react-dom/cjs/react-dom-server.node.production.js:58
+   8.8%  startFlowing node_modules/react-dom/cjs/react-dom-server.node.production.js:7494
+   7.6%  partsForObj node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:57
+   6.2%  (anon) node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:57
+   4.8%  StreamTransfer node_modules/react-router/dist/production/lib/dom/ssr/single-fetch.js:27
+   4.8%  handleRequest node_modules/router/lib/layer.js:154
+   4.3%  parserOnIncoming node:_http_server:1246
+   4.0%  flattenValue node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:35
+   2.6%  loader$2 build/server/index.js:150
+   2.5%  getNow node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:13
+   2.0%  writeReadableStreamToWritable node_modules/@react-router/node/dist/index.js:124
+   1.4%  encode node:internal/encoding:355
+   1.0%  enqueue node_modules/@react-router/node/dist/index.js:303
+
+# cpuprofiles/bun/CPU.20261217.204956.1.0.001.cpuprofile
+total 62.38s, busy (non-idle) 62.38s
+
+## Self time by package (% of busy)
+  31.0%  self    70.6% incl  native: other
+  18.9%  self    30.2% incl  native: streams/io
+  12.6%  self    54.7% incl  @react-router/node
+  12.5%  self    30.0% incl  runtime: node http
+   6.7%  self     9.5% incl  react-router/turbo-stream
+   5.7%  self    20.8% incl  runtime: node streams
+   4.2%  self    26.8% incl  react-dom/server
+   3.1%  self     3.1% incl  runtime: other js (internal:fixed_queue)
+   1.7%  self    11.7% incl  react-router
+   1.5%  self     9.2% incl  runtime: other js (node:events)
+   0.9%  self     0.9% incl  react
+   0.9%  self    19.2% incl  app build (routes, entry.server)
+   0.1%  self     0.5% incl  @react-router/express
+   0.1%  self     0.1% incl  runtime: other js (node:net)
+   0.1%  self     1.0% incl  router
+   0.1%  self     1.2% incl  express
+   0.0%  self     0.0% incl  runtime: other js (internal:validators)
+   0.0%  self     0.0% incl  mime-types
+   0.0%  self     0.9% incl  send
+   0.0%  self     0.0% incl  runtime: other js (node:zlib)
+   0.0%  self     0.0% incl  path-to-regexp
+   0.0%  self     0.0% incl  debug
+   0.0%  self     0.8% incl  runtime: other js (node:fs)
+   0.0%  self     0.0% incl  object-inspect
+   0.0%  self     0.1% incl  runtime: other js (internal:shared)
+   0.0%  self     0.0% incl  parseurl
+   0.0%  self     0.0% incl  toidentifier
+   0.0%  self     0.0% incl  runtime: other js (node:url)
+   0.0%  self     0.0% incl  qs
+   0.0%  self     0.0% incl  (program)
+   0.0%  self     0.0% incl  runtime: other js (internal:primordials)
+   0.0%  self     0.0% incl  ipaddr.js
+   0.0%  self     0.0% incl  runtime: other js (node:crypto)
+
+## Top 30 functions by self time (% of busy)
+  11.6%  write :0
+   8.3%  (anon) node:_http_server:2013
+   7.0%  Buffer :0
+   7.0%  race :0
+   5.8%  race node_modules/@react-router/node/dist/index.js:191
+   4.5%  (anon) :0
+   4.4%  read :0
+   3.0%  enqueue node_modules/@react-router/node/dist/index.js:303
+   3.0%  FixedQueue internal:fixed_queue:32
+   2.8%  (anon) node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:57
+   2.6%  finally :0
+   2.5%  enqueue :0
+   2.5%  writeReadableStreamToWritable node_modules/@react-router/node/dist/index.js:124
+   2.3%  flattenValue node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:35
+   1.6%  (anon) internal:streams/transform:50
+   1.3%  Promise :1
+   1.1%  stringify :0
+   1.0%  byteLength :0
+   0.9%  (anon) node:_http_server:2085
+   0.9%  encode :0
+   0.9%  get node:_http_outgoing:520
+   0.8%  retryNode node_modules/react-dom/cjs/react-dom-server.bun.production.js:5330
+   0.8%  (anon) internal:streams/writable:248
+   0.8%  statCb :0
+   0.7%  end :0
+   0.7%  stringify node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:31
+   0.6%  map :1
+   0.6%  join :0
+   0.6%  jsxProd node_modules/react/cjs/react-jsx-runtime.production.js:14
+   0.6%  (anon) node_modules/@react-router/node/dist/index.js:199
+   0.6%  partsForObj node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:57
+
+## Inclusive time of selected functions (% of busy)
+  48.4%  writeReadableStreamToWritable node_modules/@react-router/node/dist/index.js:124
+  26.1%  performWork node_modules/react-dom/cjs/react-dom-server.bun.production.js:6306
+  22.0%  (anon) node:_http_server:2013
+  17.5%  flushCompletedQueues node_modules/react-dom/cjs/react-dom-server.bun.production.js:6890
+  17.2%  writeChunk node_modules/react-dom/cjs/react-dom-server.bun.production.js:49
+  17.0%  startFlowing node_modules/react-dom/cjs/react-dom-server.bun.production.js:7193
+  16.9%  flushSubtree node_modules/react-dom/cjs/react-dom-server.bun.production.js:6647
+  11.6%  write :0
+   9.5%  start node_modules/react-router/dist/production/vendor/turbo-stream-v2/turbo-stream.js:111
+   7.9%  encode node_modules/react-router/dist/production/vendor/turbo-stream-v2/turbo-stream.js:96
+   7.9%  flatten node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:15
+   7.9%  stringify node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:31
+   7.2%  retryNode node_modules/react-dom/cjs/react-dom-server.bun.production.js:5330
+   6.3%  renderNodeDestructive node_modules/react-dom/cjs/react-dom-server.bun.production.js:5320
+   5.9%  partsForObj node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:57
+   5.8%  bound enqueue :0
+   5.6%  enqueue node_modules/@react-router/node/dist/index.js:303
+   4.8%  (anon) node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:57
+   3.0%  (anon) node:_http_server:432
+   3.0%  (anon) node:_http_server:382
+   2.5%  enqueue :0
+   2.3%  flattenValue node_modules/react-router/dist/production/vendor/turbo-stream-v2/flatten.js:35
+   1.1%  stringify :0
+

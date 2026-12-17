@@ -1,0 +1,6 @@
+rrfix-default-minimal-bun: WRITES /table/100 1800 18194 WRITES /table/1000 15300 138277 
+rrfix-a-minimal-bun: WRITES /table/100 3 18194 WRITES /table/1000 7 138277 
+rrfix-b-minimal-bun: WRITES /table/100 1 17100 WRITES /table/1000 1 137183 
+rrfix-default-minimal: WRITES /table/100 9 18150 WRITES /table/1000 21 138233 
+rrfix-a-minimal: WRITES /table/100 3 18150 WRITES /table/1000 7 138233 
+rrfix-b-minimal: WRITES /table/100 7 17056 WRITES /table/1000 19 137139 

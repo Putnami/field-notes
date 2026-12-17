@@ -1,0 +1,36 @@
+{"url":"http://127.0.0.1:3311/table/100","n":3000,"conns":1,"ms":22489.977512,"rps":133.3927523226418,"bytes":28390}
+app-r1-100 cpu us/req 7078 gc ms/req {'minor': 0.905, 'incremental': 0.107, 'major': 0.182} {'minor': 350, 'incremental': 50, 'major': 50}
+{"url":"http://127.0.0.1:3311/table/1000","n":2000,"conns":1,"ms":76729.69906,"rps":26.065526445451955,"bytes":245617}
+app-r1-1000 cpu us/req 37550 gc ms/req {'minor': 9.98, 'incremental': 0.702, 'major': 1.226} {'minor': 1173, 'incremental': 173, 'major': 173}
+{"url":"http://127.0.0.1:3312/table/100","n":3000,"conns":1,"ms":13895.067349,"rps":215.90395531374693,"bytes":15993}
+client-r1-100 cpu us/req 4384 gc ms/req {'minor': 0.369, 'incremental': 0.04, 'major': 0.089} {'minor': 200, 'incremental': 25, 'major': 25}
+{"url":"http://127.0.0.1:3312/table/1000","n":2000,"conns":1,"ms":24018.486652,"rps":83.2691929752977,"bytes":114769}
+client-r1-1000 cpu us/req 11417 gc ms/req {'minor': 1.013, 'incremental': 0.083, 'major': 0.196} {'minor': 480, 'incremental': 34, 'major': 34}
+{"url":"http://127.0.0.1:3313/table/100","n":3000,"conns":1,"ms":6317.886788,"rps":474.8423168484291,"bytes":11284}
+pages-r1-100 cpu us/req 1941 gc ms/req {'minor': 0.135, 'incremental': 0.007, 'major': 0.026} {'minor': 122, 'incremental': 7, 'major': 7}
+{"url":"http://127.0.0.1:3313/table/1000","n":2000,"conns":1,"ms":10943.955303,"rps":182.74928438822772,"bytes":101059}
+pages-r1-1000 cpu us/req 5138 gc ms/req {'minor': 0.415, 'incremental': 0.012, 'major': 0.024} {'minor': 400, 'incremental': 4, 'major': 4}
+{"url":"http://127.0.0.1:3311/table/100","n":3000,"conns":1,"ms":24647.753052,"rps":121.71494876919704,"bytes":28390}
+app-r2-100 cpu us/req 7811 gc ms/req {'incremental': 0.128, 'major': 0.201, 'minor': 0.995} {'incremental': 50, 'major': 50, 'minor': 344}
+{"url":"http://127.0.0.1:3311/table/1000","n":2000,"conns":1,"ms":82040.828427,"rps":24.378105857129437,"bytes":245617}
+app-r2-1000 cpu us/req 40204 gc ms/req {'minor': 10.646, 'incremental': 0.697, 'major': 1.283} {'minor': 1177, 'incremental': 175, 'major': 175}
+{"url":"http://127.0.0.1:3312/table/100","n":3000,"conns":1,"ms":15144.613521,"rps":198.09023160875682,"bytes":15993}
+client-r2-100 cpu us/req 4728 gc ms/req {'minor': 0.405, 'incremental': 0.036, 'major': 0.094} {'minor': 203, 'incremental': 25, 'major': 25}
+{"url":"http://127.0.0.1:3312/table/1000","n":2000,"conns":1,"ms":22719.052872,"rps":88.03183879486858,"bytes":114769}
+client-r2-1000 cpu us/req 10817 gc ms/req {'minor': 0.948, 'incremental': 0.074, 'major': 0.21} {'minor': 480, 'incremental': 34, 'major': 34}
+{"url":"http://127.0.0.1:3313/table/100","n":3000,"conns":1,"ms":6397.441618,"rps":468.93745642932106,"bytes":11284}
+pages-r2-100 cpu us/req 1926 gc ms/req {'minor': 0.117, 'incremental': 0.003, 'major': 0.018} {'minor': 122, 'incremental': 7, 'major': 7}
+{"url":"http://127.0.0.1:3313/table/1000","n":2000,"conns":1,"ms":12712.951968,"rps":157.31987386047206,"bytes":101059}
+pages-r2-1000 cpu us/req 6001 gc ms/req {'minor': 0.449, 'incremental': 0.009, 'major': 0.022} {'minor': 399, 'incremental': 4, 'major': 4}
+{"url":"http://127.0.0.1:3311/table/100","n":3000,"conns":1,"ms":21860.079041,"rps":137.2364662713847,"bytes":28390}
+app-r3-100 cpu us/req 6911 gc ms/req {'minor': 0.883, 'incremental': 0.089, 'major': 0.181} {'minor': 346, 'incremental': 49, 'major': 49}
+{"url":"http://127.0.0.1:3311/table/1000","n":2000,"conns":1,"ms":86561.240371,"rps":23.10502935757429,"bytes":245617}
+app-r3-1000 cpu us/req 42356 gc ms/req {'minor': 11.466, 'incremental': 0.693, 'major': 1.412} {'minor': 1174, 'incremental': 169, 'major': 169}
+{"url":"http://127.0.0.1:3312/table/100","n":3000,"conns":1,"ms":15366.215387,"rps":195.23349923482365,"bytes":15993}
+client-r3-100 cpu us/req 4797 gc ms/req {'minor': 0.397, 'incremental': 0.052, 'major': 0.086} {'minor': 202, 'incremental': 25, 'major': 25}
+{"url":"http://127.0.0.1:3312/table/1000","n":2000,"conns":1,"ms":20666.004314,"rps":96.77729519513927,"bytes":114769}
+client-r3-1000 cpu us/req 9852 gc ms/req {'minor': 0.875, 'incremental': 0.075, 'major': 0.173} {'minor': 482, 'incremental': 34, 'major': 34}
+{"url":"http://127.0.0.1:3313/table/100","n":3000,"conns":1,"ms":5930.636514,"rps":505.84789557042143,"bytes":11284}
+pages-r3-100 cpu us/req 1815 gc ms/req {'minor': 0.112, 'incremental': 0.013, 'major': 0.021} {'minor': 122, 'incremental': 7, 'major': 7}
+{"url":"http://127.0.0.1:3313/table/1000","n":2000,"conns":1,"ms":11526.04528,"rps":173.52005405274616,"bytes":101059}
+pages-r3-1000 cpu us/req 5390 gc ms/req {'minor': 0.415, 'incremental': 0.007, 'major': 0.022} {'minor': 400, 'incremental': 4, 'major': 4}

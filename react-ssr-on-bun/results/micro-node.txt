@@ -1,0 +1,10 @@
+# node v24.24.0, react-dom/server build: resolved by the runtime
+stage            rows  cpu/op(us)  wall/op(us)  chunks/op  us/extra-row(cpu)
+data              100          22           16          0
+data             1000         108          111          0  0.10
+turbo-encode      100         249          250          1
+turbo-encode     1000        1987         1994          1  1.93
+render->pipe      100         285          291          3
+render->pipe     1000        1548         1556         14  1.40
+render->bridge    100         254          254          3
+render->bridge   1000        1695         1712         14  1.60

@@ -1,0 +1,7 @@
+# Bun 1.4.5, alternating per page: first line the default server build, second line the same build with its react-dom/server import pointed at the Node.js build of React DOM.
+/ n=600 body=5068B wall/req=3041us cpu/req=2682us
+/ n=600 body=5068B wall/req=1452us cpu/req=1323us
+/table/100 n=600 body=18194B wall/req=7460us cpu/req=5877us
+/table/100 n=600 body=18194B wall/req=2657us cpu/req=2369us
+/table/1000 n=600 body=138277B wall/req=51324us cpu/req=41505us
+/table/1000 n=600 body=138277B wall/req=9881us cpu/req=9368us

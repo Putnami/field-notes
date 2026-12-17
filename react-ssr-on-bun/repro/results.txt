@@ -1,0 +1,9 @@
+# node v22.23.5, react-dom 19.3.1, build: resolved by the runtime
+direct   writes@1000=    14  cpu@100=223us cpu@1000=1758us  per-extra-row=1.71us
+bridged  writes@1000=    14  cpu@100=405us cpu@1000=1865us  per-extra-row=1.62us
+# bun 1.4.4, react-dom 19.3.1, build: resolved by the runtime
+direct   writes@1000= 15016  cpu@100=838us cpu@1000=4811us  per-extra-row=4.41us
+bridged  writes@1000= 15016  cpu@100=1359us cpu@1000=14410us  per-extra-row=14.50us
+# bun 1.4.4, react-dom 19.3.1, build: node (forced)
+direct   writes@1000=    14  cpu@100=489us cpu@1000=2365us  per-extra-row=2.08us
+bridged  writes@1000=    14  cpu@100=405us cpu@1000=2426us  per-extra-row=2.25us

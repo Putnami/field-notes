@@ -1,0 +1,169 @@
+# pages-prof-1000.cpuprofile: 7.59 s sampled, 5.26 s busy (non-idle), 1000 requests, 5255 us busy/req. Percentages of busy time.
+
+## Self time by bucket
+ 28.0%    1473 us/req  react-dom/server (Fizz, HTML render)
+ 22.7%    1193 us/req  node text encoding & buffers
+ 12.1%     636 us/req  next (other)
+ 11.2%     588 us/req  (garbage collector)
+  7.8%     413 us/req  node streams, http, events
+  4.8%     254 us/req  other: table/%5Brows%5D.tsx
+  2.8%     149 us/req  native/builtin: (anonymous)
+  1.7%      89 us/req  (program)
+  1.4%      75 us/req  other: server/base-server.ts
+  1.4%      74 us/req  react core (elements, jsx)
+  0.7%      34 us/req  other: trace/tracer.ts
+  0.4%      22 us/req  native/builtin: parse
+  0.4%      21 us/req  other: node:path
+  0.4%      21 us/req  other: lib/router-server.ts
+  0.4%      21 us/req  other: router-utils/resolve-routes.ts
+  0.3%      18 us/req  other: runtime/runtime-utils.ts
+  0.3%      15 us/req  other: utils/parse-relative-url.ts
+  0.3%      14 us/req  next app-render & stream-utils
+  0.2%      10 us/req  next: inline RSC payload into HTML
+  0.2%       9 us/req  other: server/load-manifest.external.ts
+  0.2%       8 us/req  other: server/request-meta.ts
+  0.1%       7 us/req  other: utils/add-path-prefix.ts
+  0.1%       6 us/req  other: base-http/node.ts
+  0.1%       6 us/req  native/builtin: decodeUTF8
+  0.1%       6 us/req  other: index/index.js
+  0.1%       6 us/req  native/builtin: structuredClone
+  0.1%       5 us/req  other: lib/lru-cache.ts
+  0.1%       5 us/req  other: utils/parse-url.ts
+  0.1%       5 us/req  other: server/require.ts
+  0.1%       5 us/req  other: lib/is-ipv6.ts
+  0.1%       4 us/req  other: lib/patch-set-header.ts
+  0.1%       3 us/req  other: pages/_app.tsx
+  0.1%       3 us/req  other: incremental-cache/index.ts
+  0.1%       3 us/req  other: server/load-components.ts
+  0.1%       3 us/req  other: utils/route-matcher.ts
+  0.1%       3 us/req  other: pages/_document.tsx
+  0.1%       3 us/req  other: server-ipc/utils.ts
+  0.1%       3 us/req  other: request/prefix.ts
+  0.0%       3 us/req  other: server/next.ts
+  0.0%       2 us/req  other: lib/start-server.ts
+
+## Inclusive time by bucket (a bucket counts once per sample)
+144.5%    7592 us/req  (root)
+ 71.6%    3765 us/req  node streams, http, events
+ 59.8%    3144 us/req  react-dom/server (Fizz, HTML render)
+ 27.8%    1462 us/req  next (other)
+ 25.7%    1349 us/req  node text encoding & buffers
+ 11.2%     588 us/req  (garbage collector)
+  6.7%     354 us/req  other: trace/tracer.ts
+  6.2%     323 us/req  other: table/%5Brows%5D.tsx
+  3.7%     195 us/req  other: server/base-server.ts
+  2.8%     149 us/req  native/builtin: (anonymous)
+  1.7%      89 us/req  (program)
+  1.6%      83 us/req  next app-render & stream-utils
+  1.6%      83 us/req  other: lib/router-server.ts
+  1.5%      81 us/req  react core (elements, jsx)
+  1.3%      70 us/req  other: router-utils/resolve-routes.ts
+  1.3%      68 us/req  other: lib/start-server.ts
+  0.8%      44 us/req  other: utils/parse-url.ts
+  0.6%      33 us/req  other: utils/parse-relative-url.ts
+  0.5%      25 us/req  other: server/load-components.ts
+  0.4%      23 us/req  other: server/require-hook.ts
+  0.4%      22 us/req  native/builtin: parse
+  0.4%      21 us/req  other: node:path
+  0.4%      19 us/req  other: runtime/runtime-utils.ts
+  0.3%      17 us/req  other: server/require.ts
+  0.3%      16 us/req  other: server/next.ts
+  0.3%      15 us/req  other: lib/patch-set-header.ts
+  0.2%      12 us/req  other: server/load-manifest.external.ts
+  0.2%      10 us/req  next: inline RSC payload into HTML
+  0.2%       8 us/req  other: server/request-meta.ts
+  0.1%       8 us/req  other: base-http/node.ts
+  0.1%       7 us/req  other: adapters/next-request.ts
+  0.1%       7 us/req  other: utils/add-path-prefix.ts
+  0.1%       7 us/req  other: node-environment-extensions/fast-set-immediate.external.ts
+  0.1%       7 us/req  other: index/index.js
+  0.1%       6 us/req  native/builtin: decodeUTF8
+  0.1%       6 us/req  native/builtin: structuredClone
+  0.1%       5 us/req  other: lib/lru-cache.ts
+  0.1%       5 us/req  other: pages/_document.tsx
+  0.1%       5 us/req  other: pages/_app.tsx
+  0.1%       5 us/req  other: lib/format-hostname.ts
+
+## Self time, top 40 functions
+ 14.6%     767 us/req  encode [encoding]
+ 11.2%     588 us/req  (garbage collector) [(native)]
+  4.5%     234 us/req  writeChunk [react-dom-server.edge.production.js]
+  4.4%     230 us/req  getInlineScriptSource@858 [_document.tsx]
+  3.9%     204 us/req  encodeUtf8String [(native)]
+  3.5%     182 us/req  writeUtf8String [(native)]
+  3.3%     173 us/req  flushSubtree [react-dom-server.edge.production.js]
+  2.8%     149 us/req  (anonymous) [(native)]
+  2.4%     126 us/req  retryNode [react-dom-server.edge.production.js]
+  2.4%     126 us/req  pushStartInstance [react-dom-server.edge.production.js]
+  2.2%     116 us/req  performWork [react-dom-server.edge.production.js]
+  2.1%     110 us/req  loadRows@14 [%5Brows%5D.tsx]
+  2.0%     106 us/req  renderElement [react-dom-server.edge.production.js]
+  1.7%      89 us/req  (program) [(native)]
+  1.5%      78 us/req  item@39 [%5Brows%5D.tsx]
+  1.4%      72 us/req  renderNode [react-dom-server.edge.production.js]
+  1.3%      70 us/req  pushStartGenericElement [react-dom-server.edge.production.js]
+  1.3%      67 us/req  finishedSegment [react-dom-server.edge.production.js]
+  1.2%      62 us/req  jsxProd [react-jsx-runtime.production.js]
+  0.9%      49 us/req  escapeTextForBrowser [react-dom-server.edge.production.js]
+  0.9%      48 us/req  renderChildrenArray [react-dom-server.edge.production.js]
+  0.9%      47 us/req  startChunkForTag [react-dom-server.edge.production.js]
+  0.8%      45 us/req  TablePage@26 [%5Brows%5D.tsx]
+  0.7%      37 us/req  endChunkForTag [react-dom-server.edge.production.js]
+  0.6%      32 us/req  flushCompletedQueues [react-dom-server.edge.production.js]
+  0.6%      32 us/req  renderToHTMLImpl@459 [render.tsx]
+  0.5%      27 us/req  renderNodeDestructive [react-dom-server.edge.production.js]
+  0.5%      25 us/req  structuredClone [js_transferable]
+  0.5%      24 us/req  flushSegment [react-dom-server.edge.production.js]
+  0.4%      23 us/req  prepareImpl@829 [route-module.ts]
+  0.4%      22 us/req  getServerSideProps@20 [%5Brows%5D.tsx]
+  0.4%      22 us/req  parse [(native)]
+  0.4%      21 us/req  decode [encoding]
+  0.4%      20 us/req  (anonymous)@942 [base-server.ts]
+  0.4%      19 us/req  getChildFormatContext [react-dom-server.edge.production.js]
+  0.4%      18 us/req  (anonymous) [loader]
+  0.3%      17 us/req  trace@392 [tracer.ts]
+  0.3%      15 us/req  parseRelativeUrl@35 [parse-relative-url.ts]
+  0.3%      15 us/req  uncork [node:_http_outgoing]
+  0.3%      15 us/req  (anonymous)@587 [runtime-utils.ts]
+
+## Inclusive time, top 40 functions
+144.5%    7592 us/req  (root) [(native)]
+ 50.5%    2655 us/req  (anonymous) [react-dom-server.edge.production.js]
+ 49.7%    2611 us/req  run [async_context_frame]
+ 49.4%    2597 us/req  performWork [react-dom-server.edge.production.js]
+ 45.3%    2382 us/req  retryNode [react-dom-server.edge.production.js]
+ 45.3%    2382 us/req  renderElement [react-dom-server.edge.production.js]
+ 45.3%    2380 us/req  renderNodeDestructive [react-dom-server.edge.production.js]
+ 45.2%    2373 us/req  finishFunctionComponent [react-dom-server.edge.production.js]
+ 44.6%    2342 us/req  renderNode [react-dom-server.edge.production.js]
+ 44.5%    2339 us/req  renderChildrenArray [react-dom-server.edge.production.js]
+ 18.5%     972 us/req  encode [encoding]
+ 18.3%     962 us/req  stringToChunk [react-dom-server.edge.production.js]
+ 17.9%     941 us/req  pushStartInstance [react-dom-server.edge.production.js]
+ 13.7%     718 us/req  pushStartGenericElement [react-dom-server.edge.production.js]
+ 11.2%     588 us/req  (garbage collector) [(native)]
+  9.4%     496 us/req  readableStreamAsyncIteratorNextSteps [readablestream]
+  9.4%     496 us/req  state.chainedNextSteps [readablestream]
+  9.4%     493 us/req  readableStreamDefaultReaderRead [readablestream]
+  9.4%     493 us/req  (anonymous) [readablestream]
+  9.4%     493 us/req  readableByteStreamControllerPullSteps [readablestream]
+  9.4%     492 us/req  readableByteStreamControllerCallPullIfNeeded [readablestream]
+  9.2%     484 us/req  (anonymous) [util]
+  9.2%     483 us/req  pull [react-dom-server.edge.production.js]
+  9.2%     483 us/req  startFlowing [react-dom-server.edge.production.js]
+  9.1%     478 us/req  flushCompletedQueues [react-dom-server.edge.production.js]
+  8.4%     440 us/req  flushSegment [react-dom-server.edge.production.js]
+  7.9%     415 us/req  flushSubtree [react-dom-server.edge.production.js]
+  7.7%     406 us/req  handleResponse@146 [pages-handler.js]
+  7.3%     381 us/req  (anonymous)@495 [pages-handler.js]
+  6.6%     347 us/req  pushTextInstance [react-dom-server.edge.production.js]
+  6.5%     344 us/req  trace@392 [tracer.ts]
+  5.8%     305 us/req  end [node:_http_outgoing]
+  5.7%     297 us/req  render@904 [_document.tsx]
+  5.5%     291 us/req  getInlineScriptSource@858 [_document.tsx]
+  5.2%     271 us/req  renderWithHooks [react-dom-server.edge.production.js]
+  4.7%     247 us/req  writeChunk [react-dom-server.edge.production.js]
+  4.5%     234 us/req  renderToHTMLImpl@459 [render.tsx]
+  4.2%     221 us/req  Writable.uncork [writable]
+  4.1%     213 us/req  clearBuffer [writable]
+  4.0%     210 us/req  doWrite [writable]

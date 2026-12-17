@@ -1,0 +1,7 @@
+# Default entry, the same build on Node.js 24.24.0 and on Bun 1.4.5.
+node: /table/100 n=600 body=18150B wall/req=2841us cpu/req=2531us
+bun:  /table/100 n=600 body=18194B wall/req=6650us cpu/req=5047us
+node: /table/1000 n=600 body=138233B wall/req=9616us cpu/req=9187us
+bun:  /table/1000 n=600 body=138277B wall/req=50504us cpu/req=40751us
+bun+node-dom: /table/100 n=600 body=18194B wall/req=2669us cpu/req=2468us
+bun+node-dom: /table/1000 n=600 body=138277B wall/req=9129us cpu/req=8681us

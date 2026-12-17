@@ -1,0 +1,45 @@
+busy CPU on the main thread: 3696 -> 8046 us/req, 4.83 us per row
+
+## self_bucket: us per row (share of the per-row cost)
+   1.48   30.6%  react-dom/server (Fizz, HTML render)
+   1.00   20.8%  (garbage collector)
+   0.76   15.7%  react Flight client (payload decoding, SSR layer)
+   0.32    6.7%  react Flight server (RSC payload serialization)
+   0.27    5.6%  next: inline RSC payload into HTML
+   0.25    5.1%  node text encoding & buffers
+   0.21    4.4%  page code
+   0.18    3.7%  node streams, http, events
+   0.07    1.4%  other: runtime/runtime-utils.ts
+   0.07    1.4%  next app-render & stream-utils
+   0.07    1.4%  native/builtin: (anonymous)
+   0.05    1.1%  react core (elements, jsx)
+   0.04    0.7%  native/builtin: writev
+   0.03    0.7%  native/builtin: indexOfBuffer
+   0.03    0.6%  native/builtin: runMicrotasks
+
+## self_fn: us per row (share of the per-row cost)
+   1.00   20.8%  (garbage collector) [(native)]
+   0.59   12.2%  parseModel@2192 [react-server-dom-turbopack-client.node.production.js]
+   0.37    7.7%  writeChunk@58 [react-dom-server.node.production.js]
+   0.25    5.2%  readInlineFlightData@989 [stream-ops.node.ts]
+   0.18    3.6%  pushStartInstance@1321 [react-dom-server.node.production.js]
+   0.16    3.3%  renderElement@4899 [react-dom-server.node.production.js]
+   0.16    3.2%  reviveModel@2196 [react-server-dom-turbopack-client.node.production.js]
+   0.13    2.7%  emitChunk@2166 [react-server-dom-turbopack-server.node.production.js]
+   0.12    2.5%  resolveModel@1428 [react-server-dom-turbopack-server.node.production.js]
+   0.11    2.3%  flushSubtree@7008 [react-dom-server.node.production.js]
+   0.11    2.2%  renderNode@6189 [react-dom-server.node.production.js]
+   0.10    2.0%  encodeInto [(native)]
+   0.09    1.8%  retryNode@5648 [react-dom-server.node.production.js]
+   0.08    1.7%  encodeInto [encoding]
+   0.08    1.6%  RowsTable@9 [rows-table.tsx]
+   0.07    1.5%  escapeTextForBrowser@250 [react-dom-server.node.production.js]
+   0.07    1.4%  (anonymous)@587 [runtime-utils.ts]
+   0.07    1.4%  (anonymous) [(native)]
+   0.07    1.4%  item@22 [rows-table.tsx]
+   0.06    1.3%  performWork@6670 [react-dom-server.node.production.js]
+   0.06    1.3%  jsxProd@14 [react-jsx-runtime.production.js]
+   0.06    1.3%  pushStartGenericElement@1282 [react-dom-server.node.production.js]
+   0.05    1.1%  renderModelDestructive@1716 [react-server-dom-turbopack-server.node.production.js]
+   0.05    1.0%  items@13 [page.tsx]
+   0.04    0.8%  endChunkForTag@2390 [react-dom-server.node.production.js]
